@@ -1,4 +1,4 @@
-#Feed Filter
+#How to use the Feed Filter
 
 SpaRSS provides filters per feed. The filter works in the following manner:-
 
