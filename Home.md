@@ -1,4 +1,4 @@
-# SpaRSS Wiki
+# spaRSS Wiki
 
 This wiki contains various information on spaRSS - a mobile-optimized feed reader
 
