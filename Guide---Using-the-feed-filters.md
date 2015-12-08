@@ -10,10 +10,13 @@ SpaRSS provides filters per feed. The filter works in the following manner:-
 Visually, you want your rules to be like the following:-
 
 The **REJECT** rule
+
 ![](http://i.imgur.com/s5hQiO1.png)
 
 The **ACCEPT** rule
+
 ![](http://i.imgur.com/hi6oY1e.png)
 
 The end result:-
+
 ![](http://i.imgur.com/V3q5QBg.png)
