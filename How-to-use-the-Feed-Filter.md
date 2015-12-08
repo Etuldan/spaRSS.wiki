@@ -1,6 +1,6 @@
 #How to use the Feed Filter
 
-SpaRSS provides filters per feed. The filter works in the following manner:-
+spaRSS provides filters per feed. The filter works in the following manner:-
 
 * If there are no **REJECT** rules, all feed entries will be accepted.
 * If you put only a single **ACCEPT** rule and nothing else, all entries will still be accepted, due to the above point.
